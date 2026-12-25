@@ -4,11 +4,11 @@ on:
   workflow_dispatch:
     inputs:
       model:
-        description: 'Your Model Number'
+        description: SM-S167V
         required: true
 
       recovery_link:
-        description: 'Enter the Direct Download Link (.img / .lz4 / .zip / .tar):'
+        description: https://filebin.net/#:~:text=https%3A//filebin.net/xvoy1pe5d60l3emj
         required: true   
               
 jobs:
