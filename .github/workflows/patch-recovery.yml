@@ -4,11 +4,11 @@ on:
   workflow_dispatch:
     inputs:
       model:
-        description: 'Your Model Number'
+        description: SM-S176V
         required: true
 
       recovery_link:
-        description: 'Enter the Direct Download Link (.img / .lz4 / .zip / .tar):'
+        description: https://filebin.net/2pm0fqvp3mcarpgk#:~:text=https%3A//filebin.net/2pm0fqvp3mcarpgk
         required: true   
               
 jobs:
